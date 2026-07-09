@@ -1,0 +1,102 @@
+body {
+    background-color: #f7f3ed;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    background: #fdf5eb;
+    border: 1px solid #d3c4b4;
+    padding: 30px;
+    margin: 0 auto 30px auto;
+    box-sizing: border-box;
+}
+.form-container h3 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 18px;
+    color: #333;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+input[type="text"], select {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    font-size: 14px;
+}
+button {
+    width: 100%;
+    padding: 8px;
+    background: #e0e0e0;
+    border: 1px solid #adadad;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+button:hover {
+    background: #d4d4d4;
+}
+.error-msg {
+    color: #b32424;
+    font-size: 13px;
+    font-weight: normal;
+}
+.text-right {
+    text-align: right;
+    max-width: 75%;
+    line-height: 1.2;
+}
+.center-title {
+    text-align: center;
+    font-size: 18px;
+    margin: 40px 0 20px 0;
+}
+.palette {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.color-card {
+    padding: 30px 10px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    color: #fff;
+}
+.card-name {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+.card-type {
+    font-size: 11px;
+    margin-bottom: 5px;
+    opacity: 0.9;
+    text-transform: uppercase;
+}
+.card-code {
+    font-size: 13px;
+}
+@media (max-width: 600px) {
+    .palette {
+        grid-template-columns: 1fr;
+    }
+}

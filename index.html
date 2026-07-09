@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h3>Create new color</h3>
+        <form id="colorForm" novalidate>
+            <div class="form-group">
+                <div class="label-row">
+                    <label for="colorName">Color:</label>
+                    <span id="errorName" class="error-msg"></span>
+                </div>
+                <input type="text" id="colorName">
+            </div>
+
+            <div class="form-group">
+                <label for="colorType">Type:</label>
+                <select id="colorType">
+                    <option value="RGB">RGB</option>
+                    <option value="RGBA">RGBA</option>
+                    <option value="HEX">HEX</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <div class="label-row">
+                    <label for="colorCode">Code:</label>
+                    <span id="errorCode" class="error-msg text-right"></span>
+                </div>
+                <input type="text" id="colorCode">
+            </div>
+
+            <button type="submit">Save</button>
+        </form>
+    </div>
+
+    <h3 class="center-title">All colors</h3>
+    <div class="palette" id="paletteContainer"></div>
+
+    <script src="base.js"></script>
+</body>
+</html>
